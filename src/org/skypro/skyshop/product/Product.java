@@ -1,11 +1,11 @@
 package org.skypro.skyshop.product;
 
-public class product {
+public class Product {
 
     private final String name;
     private final int price;
 
-    public product(String name, int price) {
+    public Product(String name, int price) {
         this.name = name;
         this.price = price;
     }
